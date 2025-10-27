@@ -1,8 +1,8 @@
 public class OrderItem {
-    menu menuItem;
+    Menu menuItem;
     int quantity;
 
-    OrderItem(menu menu, int qty) {
+    OrderItem(Menu menu, int qty) {
         this.menuItem = menu;
         this.quantity = qty;
     }

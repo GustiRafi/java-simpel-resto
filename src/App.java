@@ -1,24 +1,24 @@
 import java.util.Scanner;
 
 public class App {
-    static menu[] daftarMenu = {
-        new menu("Nasi Goreng", 15000, "Makanan"),
-        new menu("Mie Ayam", 12000, "Makanan"),
-        new menu("Es Teh", 5000, "Minuman"),
-        new menu("Es Jeruk", 5000, "Minuman"),
+    static Menu[] daftarMenu = {
+        new Menu("Nasi Goreng", 15000, "Makanan"),
+        new Menu("Mie Ayam", 12000, "Makanan"),
+        new Menu("Es Teh", 5000, "Minuman"),
+        new Menu("Es Jeruk", 5000, "Minuman"),
     };
 
     static void showMenuByCategory(String kategori) {
         System.out.println("=== MENU " + kategori.toUpperCase() + " ===");
-        for (menu item : daftarMenu) {
+        for (Menu item : daftarMenu) {
             if (item.kategori.equalsIgnoreCase(kategori)) {
                 System.out.println("1) " + item.nama + " - Rp" + item.harga);
             }
         }
     }
 
-    static menu findByName(String nama) {
-        for (menu item : daftarMenu) {
+    static Menu findByName(String nama) {
+        for (Menu item : daftarMenu) {
             if (item.nama.equalsIgnoreCase(nama.trim())) {
                 return item;
             }
@@ -52,7 +52,7 @@ public class App {
             return null;
         }
 
-        menu menu = findByName(nama);
+        Menu menu = findByName(nama);
         if (menu == null) {
             System.out.println("Menu '" + nama + "' tidak ditemukan.");
             return null;
