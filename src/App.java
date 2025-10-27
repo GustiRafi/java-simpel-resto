@@ -10,10 +10,17 @@ public class App {
 
     static void showMenuByCategory(String kategori) {
         System.out.println("=== MENU " + kategori.toUpperCase() + " ===");
+        int index = 1;
+
         for (Menu item : daftarMenu) {
             if (item.kategori.equalsIgnoreCase(kategori)) {
-                System.out.println("1) " + item.nama + " - Rp" + item.harga);
+                System.out.println(index + ") " + item.nama + " - Rp" + item.harga);
+                index++;
             }
+        }
+
+        if (index == 1) {
+            System.out.println("Tidak ada menu dalam kategori ini.");
         }
     }
 
