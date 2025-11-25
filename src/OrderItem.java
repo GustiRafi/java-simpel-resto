@@ -1,13 +1,21 @@
 public class OrderItem {
-    Menu menuItem;
-    int quantity;
+    private MenuItem item;
+    private int jumlah;
 
-    public OrderItem(Menu menu, int qty) {
-        this.menuItem = menu;
-        this.quantity = qty;
+    public OrderItem(MenuItem item, int jumlah) {
+        this.item = item;
+        this.jumlah = jumlah;
     }
 
-    public int total() {
-        return (menuItem == null) ? 0 : menuItem.harga * quantity;
+    public MenuItem getItem() {
+        return item;
+    }
+
+    public int getJumlah() {
+        return jumlah;
+    }
+
+    public double getTotal() {
+        return item.getHarga() * jumlah;
     }
 }

@@ -1,0 +1,11 @@
+=========== STRUK PESANAN ===========
+ayam geprek x4 @Rp20000.0 = Rp80000.0
+-------------------------------------
+Subtotal            : Rp80000.0
+Diskon Diskon Spesial 10% (10.0%) : -Rp8000.0
+Subtotal setelah diskon : Rp72000.0
+Pajak 10%          : Rp7200.0
+Biaya Service      : Rp20000.0
+-------------------------------------
+TOTAL              : Rp99200.0
+=========== TERIMA KASIH ===========

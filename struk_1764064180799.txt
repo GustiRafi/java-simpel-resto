@@ -1,0 +1,13 @@
+=========== STRUK PESANAN ===========
+Nasi Goreng x2 @Rp15000.0 = Rp30000.0
+Es Teh x1 @Rp5000.0 = Rp5000.0
+Es Jeruk x1 @Rp7000.0 = Rp7000.0
+-------------------------------------
+Subtotal            : Rp42000.0
+Diskon Diskon Spesial 10% (10.0%) : -Rp4200.0
+Subtotal setelah diskon : Rp37800.0
+Pajak 10%          : Rp3780.0
+Biaya Service      : Rp20000.0
+-------------------------------------
+TOTAL              : Rp61580.0
+=========== TERIMA KASIH ===========

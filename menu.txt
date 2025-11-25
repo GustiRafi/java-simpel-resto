@@ -1,0 +1,6 @@
+Makanan,Nasi Goreng,15000.0,Makanan,berat
+Makanan,Mie Ayam,12000.0,Makanan,berat
+Minuman,Es Teh,5000.0,Minuman,dingin
+Minuman,Es Jeruk,7000.0,Minuman,dingin
+Diskon,Diskon Spesial 10%,0.0,Diskon,10.0
+Makanan,ayam geprek,20000.0,Makanan,berat
